@@ -28,3 +28,4 @@ Para sair do prompt do python digitar:
 https://github.com/lopeslima/caderno-da-melissa/blob/main/multiplicador.py
 
  Faça um programa que pergunte ao usuario sua idade, o programa responde se ele é de maior ou menor de idade
+https://github.com/lopeslima/caderno-da-melissa/blob/main/idade.py
