@@ -38,7 +38,7 @@ R:é uma ferramenta de construção de jogos que facilita a criação de, um sub
 
 3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
 
-R:
+R:Abra o Ren'Py, clique em "+ Create New Project"; Em seguida, coloque o nome do projeto e aperte Enter; Escolha "English" e clique em Continue; Irá abrir um painel pra você escolher como você deseja a interface da sua VN; Ao se decidir, clique novamente em Continue.
 
 3.3 - Qual o comando para criar um novo personagem?
 
