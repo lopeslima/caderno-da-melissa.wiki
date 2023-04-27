@@ -46,4 +46,4 @@ R: define b = Character
 3.4 - Como exibir a fala do personagem?
 
 R: # These display lines of dialogue.
-     b "voc~e acabou de criar um jogo
+     b "voce acabou de criar um jogo
