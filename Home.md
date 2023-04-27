@@ -34,7 +34,7 @@ Questões:
 
 3.1 - O que é RENPY?
 
-R:
+R:é uma ferramenta de construção de jogos que facilita a criação de, um sub-gênero de jogos de aventura onde o jogador assume o lugar do personagem principal, cuja, interações se dão mais por escolhas narrativas.
 
 3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
 
