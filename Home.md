@@ -31,18 +31,17 @@ https://github.com/lopeslima/caderno-da-melissa/blob/main/multiplicador.py
 https://github.com/lopeslima/caderno-da-melissa/blob/main/idade.py
 
 Questões:
-
 3.1 - O que é RENPY?
 
-R:é uma ferramenta de construção de jogos que facilita a criação de, um sub-gênero de jogos de aventura onde o jogador assume o lugar do personagem principal, cuja, interações se dão mais por escolhas narrativas.
+R: é uma ferramenta de construção de jogos que facilita a criação de, um sub-gênero de jogos de aventura onde o jogador assume o lugar do personagem principal, cuja, interações se dão mais por escolhas narrativas.
 
 3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
 
-R:Abra o Ren'Py, clique em "+ Create New Project"; Em seguida, coloque o nome do projeto e aperte Enter; Escolha "English" e clique em Continue; Irá abrir um painel pra você escolher como você deseja a interface da sua VN; Ao se decidir, clique novamente em Continue.
+R: Abra o Ren'Py, clique em "+ Create New Project"; Em seguida, coloque o nome do projeto e aperte Enter; Escolha "English" e clique em Continue; Irá abrir um painel pra você escolher como você deseja a interface da sua VN; Ao se decidir, clique novamente em Continue.
 
 3.3 - Qual o comando para criar um novo personagem?
 
-R:
+R: define b = Character
 
 3.4 - Como exibir a fala do personagem?
 
