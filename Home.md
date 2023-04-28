@@ -50,4 +50,29 @@ R: # These display lines of dialogue.
 
 4.1 - Descreva como Criar um menu interativo na Engine RENPY, mostre um exemplo de código:
 
-R:
+R:  # aqui começa o menu
+menu:
+
+
+    "Claro,pode ser.":
+        jump ir
+
+    "hmm acho melhor não.":
+        jump não
+
+label ir:
+
+    b "Vamos lá então vai ser legal, não é muito longe."
+
+    jump marry
+
+label não:
+
+    b "tem certeza? não vamos demorar muiuto."
+
+    jump marry
+
+label marry:
+
+    "O caminho é lindo ne?."
+    # This ends the game.
